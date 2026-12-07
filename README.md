@@ -8,7 +8,7 @@ Sungeki Makerの読み方は「すんげきメーカー」です。
 
 ## できること
 
-- AivisSpeech / COEIROINKのローカル音声合成（[導入と操作](docs/LOCAL_SPEECH_ENGINES.md)）
+- VOICEVOX、AivisSpeech、COEIROINK、Style-Bert-VITS2（SBV2）、Qwen3-TTS、Irodori-TTSの6種類に対応。音声エンジンとモデルを別途用意し、セリフをローカルで合成して動画に使えます。[音声エンジンの設定ガイド](docs/LOCAL_SPEECH_ENGINES.md)
 - タイムラインで画像・文字・図形・音声・動画・PSD・VRMを配置、編集
 - 合成済み音声を使った編集プレビュー、Spaceキーで再生・一時停止
 - VRMのモーション・表情・関節ポーズを画面で確認しながら調整
